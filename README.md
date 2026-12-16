@@ -6,6 +6,6 @@ A short rescue plan for a full pot of oversalted vegetable soup: swap half the s
 ![rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ChristaNavisa/save-oversalted-soup-r2/rank.svg)
 ![reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/ChristaNavisa/save-oversalted-soup-r2/reward.svg)
 
-Competition: https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e
+Competition: [Save the Oversalted Soup on make.fun](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
 
 Run `python3 main.py`; it writes the plan to `/output/entry.txt`.
